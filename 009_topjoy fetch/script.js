@@ -18,20 +18,23 @@
     
 // }
 
-const messages = []
+let messages = []
 
 const massagebox = document.querySelector('#massagebox')
 const massageButton = document.querySelector('#massageButton')
 
 window.addEventListener('DOMContentLoaded',fetchuzik)
+massageButton.addEventListener('click',ujUzenet)    
 
 async function fetchuzik() {
     try {
         
-        const uzik =fetch('./uzik.csv')
+        const uzik =await fetch('./uzik.csv')
         //console.log(uzik);
-        const uzikText= uzik.text()
-        console.log(uzikText);
+        const uzikText= await uzik.text()
+        //console.log(uzikText);
+        messages=uzikText.split('\n').map((sor) => sor.trim())
+        console.log(messages)
         
     } catch (error) {
         console.log(error);
@@ -40,9 +43,8 @@ async function fetchuzik() {
     }
 }
 
-
 //console.log(massageButton,massagebox);
-massageButton.addEventListener('click',ujUzenet)
+
 
 
 function ujUzenet(){
