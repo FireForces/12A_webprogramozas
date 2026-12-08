@@ -8,3 +8,5 @@
 - [zenevalaszto](https://nyiriadam.github.io/12A_webprogramozas/006_zenevalaszto)
 - [uzletszamlalo](https://nyiriadam.github.io/12A_webprogramozas/007_uzletszamlalo)
 - [topjoy](https://nyiriadam.github.io/12A_webprogramozas/008_topjoy)
+- [topjoytopjoy](https://nyiriadam.github.io/12A_webprogramozas/009_topjoy_fetch)
+- [aracsonyfa](https://nyiriadam.github.io/12A_webprogramozas/010_karacsonyfa)
